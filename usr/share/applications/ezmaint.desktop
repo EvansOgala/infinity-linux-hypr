@@ -1,0 +1,20 @@
+[Desktop Entry]
+Categories=System;
+Comment=ezmaint tool
+Comment=ezmaint tool
+Exec=pkexec /usr/local/bin/ezmaint
+GenericName=
+GenericName=
+Icon=/usr/share/icons/default/lava-lamp.png
+Keywords=System;
+MimeType=
+Name=ezmaint
+Name=ezmaint
+Path=/usr/local/bin
+StartupNotify=false
+Terminal=true
+TerminalOptions=
+Type=Application
+Version=1.0
+X-KDE-SubstituteUID=false
+X-KDE-Username=

@@ -1,0 +1,7 @@
+[org.kde.kdecoration2]
+library=org.kde.kwin.aurorae
+theme=__aurorae__svg__Layan
+
+[Effect-blur]
+BlurStrength=5
+NoiseStrength=0

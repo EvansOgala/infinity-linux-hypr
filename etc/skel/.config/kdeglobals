@@ -1,0 +1,9 @@
+[General]
+ColorScheme=Layan
+
+[Icons]
+Theme=Infinity-Dark-Icons
+
+[KDE]
+LookAndFeelPackage=com.github.vinceliuice.Layan
+AnimationDurationFactor=0.5
