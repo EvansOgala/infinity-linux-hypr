@@ -137,3 +137,4 @@ flatpak install -y flathub org.gtk.Gtk3theme.adw-gtk3 org.gtk.Gtk3theme.adw-gtk3
 plymouth-set-default-theme infinity-bgrt
 dconf update
 paccache -rk0
+rm -rf /home/live/.cache/yay/
