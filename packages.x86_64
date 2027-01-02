@@ -40,6 +40,7 @@ memtest86+-efi
 mkinitcpio
 mkinitcpio-archiso
 mkinitcpio-nfs-utils
+procps-ng
 modemmanager
 mtools
 nano
@@ -251,19 +252,31 @@ gsfonts
 simple-scan
 system-config-printer
 
+# Build-time tools used by Hyprland plugin setup and maintenance scripts
+cmake
+figlet
+lua
+meson
+
 # Hyprland & Wayland Desktop
 accountsservice
 archlinux-appstream-data
 brightnessctl
 grim
+slurp
 gtk4
 hyprcursor
 hyprland
 hyprlock
 hyprpaper
 hyprpolkitagent
+blueman
+qt6ct
 kitty
+quickshell
+libnotify
 libadwaita
+foot
 ranger
 thunar
 thunar-archive-plugin
@@ -282,6 +295,7 @@ xsettingsd
 # Display Manager (Silent-SDDM)
 sddm
 qt6-multimedia-ffmpeg
+qt6-multimedia
 qt6-virtualkeyboard
 
 # Calamares Runtime Dependencies
@@ -316,7 +330,6 @@ downgrade
 yay
 vlc
 starship
-sassc
 jq
 zenity
 bc
@@ -331,6 +344,8 @@ mini-os-helper
 ops-console
 weather-dashboard
 cava
+coloreclipse-git
+coloreclipse-git-debug
 nwg-displays
 octopi
 spice-vdagent
@@ -340,3 +355,5 @@ spice
 qemu-ui-spice-core
 qemu-ui-spice-app
 qemu-audio-spice
+walleclipse-git
+walleclipse-git-debug

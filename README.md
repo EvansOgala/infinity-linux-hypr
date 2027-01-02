@@ -8,7 +8,8 @@
 [![Download infinity-linux](https://a.fsdn.com/con/app/sf-download-button)](https://sourceforge.net/projects/infinity-linux/files/latest/download)
 
 ## Features
-- Hyprland Desktop environment with customized dotfiles
+- Hyprland desktop environment using the Quickshell UI and configuration from [EvansOgala/ArchEclipse](https://github.com/EvansOgala/ArchEclipse)
+- ArchEclipse bar, launcher, panels, theming, and Hyprland integrations
 - Calamares installer
 - NetworkManager networking
 - PipeWire audio stack
@@ -17,8 +18,11 @@
 - BIOS and UEFI boot modes
 - Large software selection included in the live environment
 
+See the [ArchEclipse keybindings](https://github.com/EvansOgala/ArchEclipse/blob/master/.config/hypr/config/bind.lua) for the current shortcuts. The separate [`dotfiles/`](dotfiles/) experiment is not included in the ISO while it is being stabilized.
+
 ## Repository Layout
 - etc/            (System configuration, branding config)
+- dotfiles/       (Experimental Quickshell config, not included in the ISO)
 - usr/            (Wallpapers, icons, launchers, branding)
 - grub/           (GRUB bootloader configuration)
 - syslinux/       (BIOS bootloader configuration)

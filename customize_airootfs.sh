@@ -46,25 +46,18 @@ mkdir -p /home/live
 cp -rT /etc/skel /home/live
 chown -R 1010:1010 /home/live
 
-# --- 4. Install ArchEclipse packages via yay as 'live' ---
+# --- 4. Install retained ArchEclipse AUR tools via yay as 'live' ---
 su - live -c 'yay -S --needed --noconfirm \
-  aylurs-gtk-shell-git gst-libav libastal-meta bat bc figlet git p7zip wl-clipboard lsd cron \
-  socat btop dart-sass sassc fd jq translate-shell python-requests python-pillow fish \
-  bluez bluez-utils blueman-git network-manager-applet networkmanager pamixer pavucontrol \
-  playerctl pipewire brightnessctl hyprcursor hyprland swayimg kitty grimblast-git grim \
-  wf-recorder vlc imagemagick mpvpaper zenity sddm cwal fastfetch starship gtk4 libadwaita \
-  gnome-themes-extra gvfs hyprlock hyprpaper hyprpolkitagent ttf-jetbrains-mono-nerd \
-  noto-fonts-emoji phinger-cursors whitesur-gtk-theme whitesur-icon-theme kvantum \
-  kvantum-theme-whitesur-git qt5ct qt6ct-kde c-lolcat cmake meson cpio pkg-config gcc libwebp-utils noto-fonts noto-fonts-emoji ttf-dejavu ttf-jetbrains-mono-nerd opendesktop-fonts gsfonts ftgl cantarell-fonts adwaita-fonts ttf-carlito ttf-font-awesome ttf-jetbrains-mono-nerd ttf-nerd-fonts-symbols'
+  walleclipse-git coloreclipse-git phinger-cursors c-lolcat'
 
 fc-cache -fv
 
 
-# --- 5. Checkout ArchEclipse-AGS-Revived directly into /home/live ---
-git clone --depth 1 --single-branch --branch main \
-  https://github.com/EvansOgala/ArchEclipse-AGS-Revived.git /tmp/ArchEclipse
+# --- 5. Checkout the ArchEclipse Quickshell fork directly into /home/live ---
+git clone --depth 1 --single-branch --branch master \
+  https://github.com/EvansOgala/ArchEclipse.git /tmp/ArchEclipse
 git --git-dir=/tmp/ArchEclipse/.git --work-tree=/home/live checkout --force HEAD
-rm -rf /tmp/ArchEclipse /home/live/.zshrc
+rm -rf /tmp/ArchEclipse
 chown -R 1010:1010 /home/live
 
 # --- 6. Run non-interactive ArchEclipse setup modules as 'live' ---

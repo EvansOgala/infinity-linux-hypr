@@ -1,92 +1,117 @@
-/*
+QWidget {
+    color: #e6edf4;
+    background-color: #111923;
+}
 
-A branding component can ship a stylesheet (like this one)
-which is applied to parts of the Calamares user-interface.
-In principle, all parts can be styled through CSS.
-Missing parts should be filed as issues.
+QMainWindow,
+QDialog,
+QStackedWidget,
+QScrollArea,
+QWidget#mainApp,
+QWidget#sidebarApp {
+    background-color: #111923;
+}
 
-The IDs are based on the object names in the C++ code.
-You can use the Debug Dialog to find out object names:
-  - Open the debug dialog
-  - Choose tab *Tools*
-  - Click *Widget Tree* button
-The list of object names is printed in the log.
+QLabel,
+QCheckBox,
+QRadioButton {
+    background-color: transparent;
+}
 
-Documentation for styling Qt Widgets through a stylesheet
-can be found at
-    https://doc.qt.io/qt-5/stylesheet-examples.html
-    https://doc.qt.io/qt-5/stylesheet-reference.html
-In Calamares, styling widget classes is supported (e.g.
-using `QComboBox` as a selector).
+QPushButton,
+QToolButton {
+    background-color: #223142;
+    border: 1px solid #354b5e;
+    border-radius: 6px;
+    padding: 6px 12px;
+}
 
-This example stylesheet has all the actual styling commented out.
-The examples are not exhaustive.
+QPushButton:hover,
+QToolButton:hover {
+    background-color: #2c4255;
+    border-color: #4cd5cd;
+}
 
-*/
+QPushButton:pressed,
+QToolButton:pressed {
+    background-color: #24515a;
+}
 
-/*** Generic Widgets.
- *
- * You can style **all** widgets of a given class by selecting
- * the class name. Some widgets have specialized sub-selectors.
- */
+QPushButton:disabled,
+QToolButton:disabled {
+    color: #718090;
+    background-color: #1a2430;
+    border-color: #293746;
+}
 
-/*
-QPushButton { background-color: green; }
-*/
+QLineEdit,
+QComboBox,
+QSpinBox,
+QDoubleSpinBox,
+QTextEdit,
+QPlainTextEdit {
+    color: #e6edf4;
+    background-color: #0c121a;
+    border: 1px solid #354b5e;
+    border-radius: 5px;
+    padding: 5px;
+    selection-background-color: #24515a;
+}
 
-/*** Main application window.
- *
- * The main application window has the sidebar, which in turn
- * contains a logo and a list of items -- note that the list
- * can **not** be styled, since it has its own custom C++
- * delegate code.
- */
+QComboBox QAbstractItemView,
+QListView,
+QTreeView,
+QTableView {
+    color: #e6edf4;
+    background-color: #141e29;
+    alternate-background-color: #192532;
+    border: 1px solid #354b5e;
+    selection-background-color: #24515a;
+    selection-color: #f2fffe;
+}
 
-/*
-#mainApp { }
-#sidebarApp { }
-#logoApp { }
-*/
+QHeaderView::section {
+    color: #d6e0e8;
+    background-color: #1c2936;
+    border: 1px solid #354b5e;
+    padding: 5px;
+}
 
-/*** Welcome module.
- *
- * There are plenty of parts, but the buttons are the most interesting
- * ones (donate, release notes, ...). The little icon image can be
- * styled through *qproperty-icon*, which is a little obscure.
- * URLs can reference the QRC paths of the Calamares application
- * or loaded via plugins or within the filesystem. There is no
- * comprehensive list of available icons, though.
- */
+QProgressBar {
+    color: #e6edf4;
+    background-color: #0c121a;
+    border: 1px solid #354b5e;
+    border-radius: 4px;
+    text-align: center;
+}
 
-/*
-QPushButton#aboutButton { qproperty-icon: url(:/data/images/release.svg); }
-#donateButton,
-#supportButton,
-#releaseNotesButton,
-#knownIssuesButton { qproperty-icon: url(:/data/images/help.svg); }
-*/
+QProgressBar::chunk {
+    background-color: #3baea9;
+    border-radius: 3px;
+}
 
-/*** Partitioning module.
- *
- * Many moving parts, which you will need to experiment with.
- */
+QScrollBar:vertical,
+QScrollBar:horizontal {
+    background-color: #111923;
+    border: none;
+    margin: 0;
+}
 
-/*
-#bootInfoIcon { }
-#bootInfoLable { }
-#deviceInfoIcon { }
-#defineInfoLabel { }
-#scrollAreaWidgetContents { }
-#partitionBarView { }
-*/
+QScrollBar::handle:vertical,
+QScrollBar::handle:horizontal {
+    background-color: #354b5e;
+    border-radius: 4px;
+    min-height: 24px;
+    min-width: 24px;
+}
 
-/*** Licensing module.
- *
- * The licensing module paints individual widgets for each of
- * the licenses. The item can be collapsed or expanded.
- */
+QScrollBar::handle:vertical:hover,
+QScrollBar::handle:horizontal:hover {
+    background-color: #4cd5cd;
+}
 
-/*
-#licenseItem {  }
-#licenseItemFullText {  }
-*/
+QScrollBar::add-line,
+QScrollBar::sub-line {
+    width: 0;
+    height: 0;
+}
